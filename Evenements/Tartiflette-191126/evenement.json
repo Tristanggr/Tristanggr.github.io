@@ -3,8 +3,5 @@
   "date": "19-11-2026",
   "description": "",
   "lienInscription": "",
-  "affiche": null,
-  "photosExclues": [
-    "1.png"
-  ]
+  "affiche": "affiche.webp"
 }
